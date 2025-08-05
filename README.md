@@ -18,3 +18,8 @@ The Dashboard build using the following technologies:
 4.Goal Of The Dashboard.
 
 The goal of this dashboard here was to analyze how many cases were found in which country and which continent,how many deaths occured and how many people recovered. With its help we can find out which nation needs to be controlled their new patients according to their records.
+
+5.Screenshot
+
+Show what the dashboard looks like.
+[Dashboard Preview] (https://github.com/MohammadAaveshKhan/Corona-Dashboard/blob/main/Corona_Virus.png)
